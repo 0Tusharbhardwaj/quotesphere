@@ -6,3 +6,5 @@
 
 - Commit iteration 2 completed.
 
+- Commit iteration 3 completed.
+
